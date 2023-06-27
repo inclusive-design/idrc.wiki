@@ -1,0 +1,14 @@
+Projects can be edited by visiting http://idrc.ocadu.ca/admin/#/collections/projects (you will be prompted to log in to the CMS if you are not yet logged in).
+
+By default, the project will be shown in a two column layout, with English on the left and French on the right:
+
+![Screenshot of the IDRC content management system showing a project with English and French content editing in two columns.](https://github.com/inclusive-design/idrc/assets/605361/5ba1a0f0-ca4e-42e3-b5d0-ae517d6a4a8a)
+
+If you wish to view a preview in the right column, you can click the "Toggle localization" button on the upper right (an icon of a document). This will hide the French (right) column and replace it with a preview of the English (left) column. To switch back to content in the right column, click the "Toggle localization" button again.
+
+## Important notes
+
+* English content is always required.
+* French project pages will be given a prefix of `/fr/` and the same URL as the English project. For example:  
+  `/projects/example-project`  
+  `/projects/fr/example-project`
