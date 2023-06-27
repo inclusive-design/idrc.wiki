@@ -12,3 +12,4 @@ If you wish to view a preview in the right column, you can click the "Toggle loc
 * French project pages will be given a prefix of `/fr/` and the same URL as the English project. For example:  
   `/projects/example-project`  
   `/projects/fr/example-project`
+* If you want to preview French content, you can change the language of the left column using the "Writing in" dropdown menu and then hide the right column as described above. However, you should always edit using English on the left and French on the write so that you can compare the content across both languages and ensure consistency between them.
