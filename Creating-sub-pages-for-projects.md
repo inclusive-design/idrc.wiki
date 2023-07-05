@@ -18,5 +18,8 @@ The following steps will guide you through creating sub-pages for a project.
    * **Body:** This is where you author the content of the sub page.
 6. Save the sub page.
 7. Repeat steps 4 to 6 for each sub page you want.
-8. Going to the website and viewing the project with sub pages should now have a sub page navigation appearing on the righthand side.
+8. Going to the website and viewing the project with sub pages should now have a sub page navigation appearing on the right-hand side.
 
+## Creating sub pages for sub pages
+
+It is possible to have multiple levels of sub  pages (i.e. sub pages that have sub pages, and so on). To make a sub page of another sub page, follow the same steps as above with a slight modification to Step 5. When selecting the Parent Page in Step 5, choose the sub page from the list to be the parent (instead of the main project page). Save the page and you should now have a sub page navigation from the sub page.
