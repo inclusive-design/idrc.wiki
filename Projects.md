@@ -1,4 +1,12 @@
-Projects can be edited by visiting http://idrc.ocadu.ca/admin/#/collections/projects (you will be prompted to log in to the CMS if you are not yet logged in).
+## Creating or editing a project
+
+A new project can be created by:
+* selecting Projects in the left Collections sidebar (or by going to the [Projects collection link](http://idrc.ocadu.ca/admin/#/collections/projects) directly), and then by selecting the "New Project" button.
+* you will be prompted to log in to the CMS if you are not yet logged in.
+
+An existing project can be edited by selecting the name of the Project page from the Projects collection listing.
+
+## The project editor
 
 By default, the project will be shown in a two column layout, with English on the left and French on the right:
 
